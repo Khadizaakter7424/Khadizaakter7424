@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-label="Domain edge: Finance and Banking. What I build: full CRUD systems in ASP.NET. Growing into ASP.NET Core, Entity Framework and SQL Server.">
+<g>
+  <rect x="0.5" y="0.5" width="379" height="219" rx="16" fill="#111720" stroke="#30363d"/>
+  <rect x="0.5" y="0.5" width="379" height="4" rx="2" fill="#3fb950">
+    <animate attributeName="opacity" values="0.55;1;0.55" dur="4s" begin="0.0s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="28" y="26" width="48" height="48" rx="12" fill="#3fb950" fill-opacity="0.14" stroke="#3fb950" stroke-opacity="0.45"/>
+  <text x="52" y="59" font-family="'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif" font-size="24" text-anchor="middle">🏦</text>
+  <text x="92" y="58" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="20" font-weight="700" fill="#f0f6fc">Domain Edge</text>
+  <text x="28" y="112" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#9da7b3">BBA &amp; MBA in Finance &amp; Banking.</text><text x="28" y="135" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#9da7b3">I understand the business logic behind</text><text x="28" y="158" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#9da7b3">the data: ledgers, inventory, records</text><text x="28" y="181" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#9da7b3">and reports.</text>
+</g>
+<g>
+  <rect x="410.5" y="0.5" width="379" height="219" rx="16" fill="#111720" stroke="#30363d"/>
+  <rect x="410.5" y="0.5" width="379" height="4" rx="2" fill="#58a6ff">
+    <animate attributeName="opacity" values="0.55;1;0.55" dur="4s" begin="0.6s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="438" y="26" width="48" height="48" rx="12" fill="#58a6ff" fill-opacity="0.14" stroke="#58a6ff" stroke-opacity="0.45"/>
+  <text x="462" y="59" font-family="'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif" font-size="24" text-anchor="middle">🧱</text>
+  <text x="502" y="58" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="20" font-weight="700" fill="#f0f6fc">What I Build</text>
+  <text x="438" y="112" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#9da7b3">Full CRUD systems in ASP.NET MVC 5</text><text x="438" y="135" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#9da7b3">and ASP.NET Core MVC, using EF</text><text x="438" y="158" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#9da7b3">Database First and Code First</text><text x="438" y="181" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#9da7b3">on SQL Server.</text>
+</g>
+<g>
+  <rect x="820.5" y="0.5" width="379" height="219" rx="16" fill="#111720" stroke="#30363d"/>
+  <rect x="820.5" y="0.5" width="379" height="4" rx="2" fill="#a371f7">
+    <animate attributeName="opacity" values="0.55;1;0.55" dur="4s" begin="1.2s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="848" y="26" width="48" height="48" rx="12" fill="#a371f7" fill-opacity="0.14" stroke="#a371f7" stroke-opacity="0.45"/>
+  <text x="872" y="59" font-family="'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif" font-size="24" text-anchor="middle">🌱</text>
+  <text x="912" y="58" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="20" font-weight="700" fill="#f0f6fc">Growing Into</text>
+  <text x="848" y="112" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#9da7b3">Deep-diving into ASP.NET Core, EF</text><text x="848" y="135" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#9da7b3">&amp; SQL Server. Trained at IsDB-BISEW</text><text x="848" y="158" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#9da7b3">on cross-platform apps with</text><text x="848" y="181" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#9da7b3">ASP.NET, Angular &amp; React.</text>
+</g></svg>

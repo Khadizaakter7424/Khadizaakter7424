@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-label="Journey: BBA and MBA in Finance and Banking, IsDB-BISEW Scholar, Junior .NET Developer, next full-stack and cross-platform"><line x1="150" y1="58" x2="1050" y2="58" stroke="#30363d" stroke-width="2"/><line x1="150" y1="58" x2="1050" y2="58" stroke="#3fb950" stroke-width="2" stroke-dasharray="8 10"><animate attributeName="stroke-dashoffset" from="36" to="0" dur="1.6s" repeatCount="indefinite"/></line><circle r="5" cy="58" fill="#ffffff"><animate attributeName="cx" values="150;1050" dur="5s" repeatCount="indefinite"/></circle>
+<circle cx="150" cy="58" r="34" fill="#0d1117" stroke="#3fb950" stroke-width="2"/>
+<circle cx="150" cy="58" r="34" fill="#3fb950" fill-opacity="0.12"/>
+<text x="150" y="68" font-family="'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif" font-size="28" text-anchor="middle">🏦</text>
+<text x="150" y="124" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="700" fill="#f0f6fc" text-anchor="middle">BBA &amp; MBA</text>
+<text x="150" y="148" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13.5" fill="#8b949e" text-anchor="middle">Finance &amp; Banking</text>
+<circle cx="450" cy="58" r="34" fill="#0d1117" stroke="#58a6ff" stroke-width="2"/>
+<circle cx="450" cy="58" r="34" fill="#58a6ff" fill-opacity="0.12"/>
+<text x="450" y="68" font-family="'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif" font-size="28" text-anchor="middle">🎓</text>
+<text x="450" y="124" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="700" fill="#f0f6fc" text-anchor="middle">IsDB-BISEW Scholar</text>
+<text x="450" y="148" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13.5" fill="#8b949e" text-anchor="middle">ASP.NET · Angular · React</text>
+<circle cx="750" cy="58" r="34" fill="#0d1117" stroke="#a371f7" stroke-width="2"/>
+<circle cx="750" cy="58" r="34" fill="#a371f7" fill-opacity="0.12"/>
+<text x="750" y="68" font-family="'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif" font-size="28" text-anchor="middle">💻</text>
+<text x="750" y="124" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="700" fill="#f0f6fc" text-anchor="middle">Junior .NET Developer</text>
+<text x="750" y="148" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13.5" fill="#8b949e" text-anchor="middle">ASP.NET Core · EF · SQL Server</text>
+<circle cx="1050" cy="58" r="34" fill="#0d1117" stroke="#f0883e" stroke-width="2"/>
+<circle cx="1050" cy="58" r="34" fill="#f0883e" fill-opacity="0.12"/>
+<text x="1050" y="68" font-family="'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif" font-size="28" text-anchor="middle">🚀</text>
+<text x="1050" y="124" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="700" fill="#f0f6fc" text-anchor="middle">Next</text>
+<text x="1050" y="148" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13.5" fill="#8b949e" text-anchor="middle">Full-stack &amp; cross-platform</text></svg>
