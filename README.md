@@ -145,20 +145,18 @@ I come from a **Finance & Banking** background (BBA & MBA) and moved into softwa
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Khadizaakter7424&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=3fb950&icon_color=3fb950&include_all_commits=true" height="180" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Khadizaakter7424&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=3fb950" height="180" alt="Top languages" />
+[![GitHub followers](https://img.shields.io/github/followers/Khadizaakter7424?style=for-the-badge&logo=github&logoColor=white&label=Followers&labelColor=0d1117&color=238636)](https://github.com/Khadizaakter7424?tab=followers)
+[![Joined GitHub](https://img.shields.io/badge/Dhaka-Bangladesh-0d1117?style=for-the-badge&logo=googlemaps&logoColor=white&label=Based%20in&color=1f6feb)](https://github.com/Khadizaakter7424)
 
 <br/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Khadizaakter7424&theme=github-dark-blue&hide_border=true&background=0d1117" height="170" alt="GitHub streak" />
 
-<br/>
+<br/><br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=Khadizaakter7424&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" alt="GitHub trophies" />
+**📅 Contribution Calendar**
 
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Khadizaakter7424&bg_color=0d1117&color=3fb950&line=3fb950&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution activity graph" />
+<img src="https://ghchart.rshah.org/3fb950/Khadizaakter7424" width="95%" alt="Contribution calendar" />
 
 </div>
 
