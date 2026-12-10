@@ -1,10 +1,10 @@
 <!-- ===================== HEADER ===================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a7f37,100:238636&height=200&section=header&text=Khadiza%20Akter&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Junior%20.NET%20Developer%20%7C%20Finance%20%E2%86%92%20Code&descSize=18&descAlignY=58&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,45:0f3d2e,100:238636&height=230&section=header&text=Khadiza%20Akter&fontSize=54&fontColor=ffffff&fontAlignY=40&desc=Junior%20.NET%20Developer%20%C2%B7%20Finance%20%E2%86%92%20Code&descSize=18&descAlignY=62&animation=fadeIn" width="100%" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=238636&center=true&vCenter=true&width=620&lines=Building+clean%2C+scalable+web+apps;ASP.NET+Core+%C2%B7+Entity+Framework+%C2%B7+SQL+Server;From+Finance+%26+Banking+to+shipping+C%23+code+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=3FB950&center=true&vCenter=true&width=640&lines=Building+clean%2C+scalable+web+apps;ASP.NET+Core+%C2%B7+Entity+Framework+%C2%B7+SQL+Server;From+Finance+%26+Banking+to+shipping+C%23+code+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
 <br/><br/>
@@ -16,15 +16,20 @@
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/🌐_Visit_My_Portfolio-238636?style=for-the-badge)](https://myportfolio-kappa-six-53.vercel.app)
-[![Projects](https://img.shields.io/badge/🚀_See_Projects-1f6feb?style=for-the-badge)](#-featured-projects)
-[![Contact](https://img.shields.io/badge/📬_Get_In_Touch-D14836?style=for-the-badge)](#-lets-connect)
+[![Portfolio](https://img.shields.io/badge/%F0%9F%8C%90%20Portfolio-238636?style=for-the-badge)](https://myportfolio-kappa-six-53.vercel.app)
+[![Projects](https://img.shields.io/badge/%F0%9F%9A%80%20Projects-1f6feb?style=for-the-badge)](#-featured-projects)
+[![Contact](https://img.shields.io/badge/%F0%9F%93%AC%20Contact-D14836?style=for-the-badge)](#-lets-connect)
 
 </div>
 
----
+<br/>
 
+<!-- ===================== ABOUT ===================== -->
 ## 👩‍💻 About Me
+
+<table>
+<tr>
+<td width="55%" valign="top">
 
 ```bash
 $ whoami
@@ -34,10 +39,14 @@ $ role --show
 > Junior .NET Developer
 
 $ tech --stack
-> C# · ASP.NET Core · Entity Framework · SQL Server · jQuery
+> C# · ASP.NET Core · Entity Framework
+> SQL Server · jQuery
 ```
 
 I come from a **Finance & Banking** background (BBA & MBA) and moved into software development. I enjoy turning real-world business processes into clean, well-structured web applications.
+
+</td>
+<td width="45%" valign="top">
 
 - 🎓 **IsDB-BISEW Scholar**: hands-on training in cross-platform apps using ASP.NET, Angular & React
 - 💼 Finance & Banking domain knowledge, now building software professionally
@@ -46,85 +55,77 @@ I come from a **Finance & Banking** background (BBA & MBA) and moved into softwa
 - ⚡ Passionate about writing **clean, well-structured code**
 - 🤝 Open to collaborating on **.NET / full-stack** projects
 
+</td>
+</tr>
+</table>
+
 <br/>
 
+<!-- ===================== JOURNEY ===================== -->
 ### 🧭 My Journey
 
-```mermaid
-flowchart LR
-    A["🏦 BBA & MBA<br/>Finance & Banking"] --> B["🎓 IsDB-BISEW Scholar<br/>ASP.NET · Angular · React"]
-    B --> C["💻 Junior .NET Developer<br/>ASP.NET Core · EF · SQL Server"]
-    C --> D["🚀 Next<br/>Full-stack & cross-platform"]
-```
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="22%"><h3>🏦</h3><b>BBA & MBA</b><br/><sub>Finance & Banking</sub></td>
+<td align="center"><h2>➜</h2></td>
+<td align="center" width="22%"><h3>🎓</h3><b>IsDB-BISEW Scholar</b><br/><sub>ASP.NET · Angular · React</sub></td>
+<td align="center"><h2>➜</h2></td>
+<td align="center" width="22%"><h3>💻</h3><b>Junior .NET Developer</b><br/><sub>ASP.NET Core · EF · SQL Server</sub></td>
+<td align="center"><h2>➜</h2></td>
+<td align="center" width="22%"><h3>🚀</h3><b>Next</b><br/><sub>Full-stack & cross-platform</sub></td>
+</tr>
+</table>
+
+</div>
 
 ---
 
+<!-- ===================== TECH STACK ===================== -->
 ## 🛠️ Tech Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=cs,dotnet,mssql,mongodb,nodejs,html,css,jquery,bootstrap&theme=dark" alt="Core skills" />
-<br/><br/>
-<img src="https://skillicons.dev/icons?i=angular,react,git,github,visualstudio&theme=dark" alt="Learning and tools" />
+<table>
+<tr>
+<td align="center" width="25%"><b>⚙️ Backend</b></td>
+<td align="center" width="25%"><b>🎨 Frontend</b></td>
+<td align="center" width="25%"><b>🧪 Testing & Cross-platform</b></td>
+<td align="center" width="25%"><b>🌱 Learning</b></td>
+</tr>
+<tr>
+<td align="center" valign="top">
+<img src="https://skillicons.dev/icons?i=cs,dotnet,mongodb,nodejs&theme=dark&perline=4" alt="Backend icons" /><br/>
+<img src="https://img.shields.io/badge/Entity%20Framework-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="Entity Framework" /><br/>
+<img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
+</td>
+<td align="center" valign="top">
+<img src="https://skillicons.dev/icons?i=html,css,jquery,bootstrap&theme=dark&perline=4" alt="Frontend icons" /><br/>
+<img src="https://img.shields.io/badge/Razor-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="Razor" />
+<img src="https://img.shields.io/badge/Blazor-512BD4?style=flat-square&logo=blazor&logoColor=white" alt="Blazor" />
+</td>
+<td align="center" valign="top">
+<img src="https://img.shields.io/badge/xUnit-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="xUnit" /><br/>
+<img src="https://img.shields.io/badge/.NET%20MAUI-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET MAUI" />
+</td>
+<td align="center" valign="top">
+<img src="https://skillicons.dev/icons?i=angular,react&theme=dark&perline=4" alt="Learning icons" />
+</td>
+</tr>
+</table>
+
+<br/>
+
+**🧰 Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,visualstudio&theme=dark" alt="Tools" />
 
 </div>
 
-<details open>
-<summary><b>⚙️ Backend</b></summary>
-<br/>
-
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![EF](https://img.shields.io/badge/Entity%20Framework-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-
-</details>
-
-<details open>
-<summary><b>🎨 Frontend</b></summary>
-<br/>
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
-![Razor](https://img.shields.io/badge/Razor-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=flat-square&logo=blazor&logoColor=white)
-
-</details>
-
-<details open>
-<summary><b>🧪 Testing & Cross-platform</b></summary>
-<br/>
-
-![xUnit](https://img.shields.io/badge/xUnit-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![.NET MAUI](https://img.shields.io/badge/.NET%20MAUI-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-
-</details>
-
-<details open>
-<summary><b>🌱 Learning</b></summary>
-<br/>
-
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-
-</details>
-
-<details open>
-<summary><b>🧰 Tools</b></summary>
-<br/>
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white)
-
-</details>
-
 ---
 
+<!-- ===================== PROJECTS ===================== -->
 ## 🚀 Featured Projects
 
 | Project | Description | Tech |
@@ -139,21 +140,31 @@ flowchart LR
 
 ---
 
+<!-- ===================== STATS ===================== -->
 ## 📊 GitHub Stats
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Khadizaakter7424&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=238636&icon_color=238636" height="170" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Khadizaakter7424&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=238636" height="170" alt="Top languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=Khadizaakter7424&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=3fb950&icon_color=3fb950&include_all_commits=true" height="180" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Khadizaakter7424&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=3fb950" height="180" alt="Top languages" />
+
+<br/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Khadizaakter7424&theme=github-dark-blue&hide_border=true&background=0d1117" height="170" alt="GitHub streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Khadizaakter7424&bg_color=0d1117&color=238636&line=238636&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution activity graph" />
+<br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=Khadizaakter7424&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" alt="GitHub trophies" />
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Khadizaakter7424&bg_color=0d1117&color=3fb950&line=3fb950&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution activity graph" />
 
 </div>
 
 ---
 
+<!-- ===================== CONTACT ===================== -->
 ## 📬 Let's Connect
 
 <div align="center">
@@ -164,8 +175,8 @@ flowchart LR
 
 <br/>
 
-*💡 "Turning business logic into clean code."*
+*💡 Turning business logic into clean code.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a7f37,100:238636&height=100&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,45:0f3d2e,100:238636&height=120&section=footer" width="100%" />
 
 </div>
